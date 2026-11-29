@@ -237,9 +237,8 @@ end
 
 local BoldFontData = loadstring(game:HttpGet('https://raw.githubusercontent.com/saliva-dot/ui-object-new/refs/heads/main/font-data/base-font.luau'))()
 do
-    local Regular = library_object:LoadFont("kimikahax_regular", "open-sans-px.ttf",    
-    "https://raw.githubusercontent.com/sametexe001/luas/refs/heads/main/fonts/ProggyClean.ttf", 400)
-    local Bold = library_object:LoadEmbeddedFont("kimikahax_bold", "kimikahax-bold.ttf", BoldFontData, 700)
+    local Regular = library_object:LoadFont("bold", "open-sans-px.ttf", "https://raw.githubusercontent.com/sametexe001/luas/refs/heads/main/fonts/ProggyClean.ttf", 400)
+    local Bold = library_object:LoadFont("bold", "open-sans-px.ttf", "https://raw.githubusercontent.com/sametexe001/luas/refs/heads/main/fonts/ProggyClean.ttf", 400)
 
     if Regular then
         library_object.Font = Regular
@@ -248,7 +247,7 @@ do
 
     if Bold then
         library_object.BoldFont = Bold
-        library_object.BoldFontSize = 14
+        library_object.BoldFontSize = 12
     end
 end
 --#endregion
