@@ -66,10 +66,10 @@ local library_object = {
     SetFlags = { },
 
     Theme = {
-        ["Accent"]                  = FromRGB(173, 111, 240),
+        ["Accent"]                  = FromRGB(174, 144, 80),
         ["Background"]              = FromRGB(32, 35, 35),
         ["Inline"]                  = FromRGB(45, 49, 49),
-        ["Contrast"]                = FromRGB(52, 56, 56),
+        ["Contrast"]                = FromRGB(77, 82, 82),
         ["Outline"]                 = FromRGB(23, 25, 25),
         ["Tab Button Low Contrast"] = FromRGB(37, 40, 40),
         ["Text Color"]              = FromRGB(220, 220, 220),
