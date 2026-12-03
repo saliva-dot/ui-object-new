@@ -60,7 +60,7 @@ local GetHui = function()
 end
 
 local library_object = {
-    Name = "salvia.client",
+    Name = "salvia.pub",
 
     Flags = { },
     SetFlags = { },
